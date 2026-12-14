@@ -26,6 +26,11 @@
                         class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15 aria-[current=page]:bg-white/10">
                         Loans
                     </a>
+                    <a href="{{ route('daily-collection-report') }}"
+                        @if (request()->routeIs('daily-collection-report') || request()->routeIs('daily-collection')) aria-current="page" @endif
+                        class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15 aria-[current=page]:bg-white/10">
+                        Collection Report
+                    </a>
                 </nav>
             </div>
         </header>
